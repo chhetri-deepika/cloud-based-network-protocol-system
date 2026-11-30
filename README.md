@@ -4,7 +4,7 @@ A Python-based network communication and testing platform that implements TCP an
 
 **Live Application:** http://16.178.83.139:8000
 
-**GitHub Repository:** https://github.com/vatsa2005rishika/Cloud-Based-Network-Protocol-System
+**GitHub Repository:** https://github.com/chhetri-deepika/cloud-based-network-protocol-system
 
 ---
 
@@ -154,7 +154,7 @@ Cloud-Based-Network-Protocol-System/
 ### Step 1: Clone the repository
 
 ```bash
-git clone https://github.com/vatsa2005rishika/Cloud-Based-Network-Protocol-System.git
+git clone https://github.com/chhetri-deepika/cloud-based-network-protocol-system.git
 ```
 
 ```bash
@@ -265,7 +265,7 @@ The application was deployed on an AWS EC2 instance with Ubuntu Server 24.04 LTS
 ### Clone the project on EC2
 
 ```bash
-git clone https://github.com/vatsa2005rishika/Cloud-Based-Network-Protocol-System.git
+git clone https://github.com/chhetri-deepika/cloud-based-network-protocol-system.git
 ```
 
 ```bash
@@ -388,7 +388,7 @@ These are website response-time measurements, not TCP/UDP throughput measurement
 ## 14. Project Links
 
 **GitHub Repository:**  
-https://github.com/vatsa2005rishika/Cloud-Based-Network-Protocol-System
+https://github.com/chhetri-deepika/cloud-based-network-protocol-system
 
 **Deployed Web Application:**  
 http://16.178.83.139:8000
